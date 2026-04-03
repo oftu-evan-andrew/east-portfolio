@@ -220,7 +220,10 @@ export function executeCommand(raw: string): CommandResult {
                 }
             }
             const proj = PROJECTS[n - 1]
-            const url = proj.url ?? (proj.repo ? `https://${proj.repo}` : null)
+            const rawUrl = proj.url ?? proj.repo ?? null
+            const url = rawUrl
+                ? rawUrl.startsWith('http') ? rawUrl : `https://${rawUrl}`
+                : null
             if (!url) {
                 return { output: [warn(`  ${proj.name} has no link available.`)], shouldClear: false }
             }
