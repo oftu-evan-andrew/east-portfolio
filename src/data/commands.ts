@@ -73,9 +73,9 @@ export function buildProjectsOutput(): OutputLine[] {
     ]
 
     PROJECTS.forEach((p, i) => {
-        const statusColor =
-            p.status === 'live' ? '' :
-                p.status === 'wip' ? '' : ''
+        // const statusColor =
+        //     p.status === 'live' ? '' :
+        //         p.status === 'wip' ? '' : ''
 
         lines.push(info(`  [${String(i + 1).padStart(2, '0')}] ${p.name} - ${p.status.toUpperCase()}`))
         lines.push(line(`       ${p.description}`))

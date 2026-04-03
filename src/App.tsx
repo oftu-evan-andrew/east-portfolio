@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react'
-import { NavBar } from './components/NavBar'
+
 import { Terminal } from './components/Terminal/Terminal'
 import type { PageKey } from './types'
 
@@ -7,14 +7,14 @@ export default function App() {
   const [currentPage, setCurrentPage] = useState<PageKey>('home')
   const simulateRef = useRef<((cmd: string) => void) | null>(null)
 
-  const handleNavClick = (cmd: string) => {
-    simulateRef.current?.(cmd)
-    const pageMap: Record<string, PageKey> = {
-      home: 'home', about: 'about', projects: 'projects',
-      skills: 'skills', contact: 'contact', help: 'help',
-    }
-    if (pageMap[cmd]) setCurrentPage(pageMap[cmd])
-  }
+  // const handleNavClick = (cmd: string) => {
+  //   simulateRef.current?.(cmd)
+  //   const pageMap: Record<string, PageKey> = {
+  //     home: 'home', about: 'about', projects: 'projects',
+  //     skills: 'skills', contact: 'contact', help: 'help',
+  //   }
+  //   if (pageMap[cmd]) setCurrentPage(pageMap[cmd])
+  // }
 
   const handlePageChange = (page: string) => {
     const pageMap: Record<string, PageKey> = {
