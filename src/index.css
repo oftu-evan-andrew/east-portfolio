@@ -1,0 +1,164 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #0c0c0c;
+}
+
+body {
+  font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace;
+  -webkit-font-smoothing: antialiased;
+}
+
+.crt-glow {
+  text-shadow: 0 0 4px #00ff41, 0 0 10px #00ff4160, 0 0 20px #00ff4120;
+}
+
+.crt-glow-amber {
+  text-shadow: 0 0 4px #ffb800, 0 0 10px #ffb80060;
+}
+
+.crt-glow-red {
+  text-shadow: 0 0 4px #ff3333, 0 0 10px #ff333360;
+}
+
+.crt-glow-blue {
+  text-shadow: 0 0 4px #4fc3f7, 0 0 10px #4fc3f760;
+}
+
+/* scanlines are rendered as real DOM elements in App.tsx */
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0c0c0c;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e1e1e;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00ff4140;
+}
+
+::selection {
+  background: #00ff4130;
+  color: #00ff41;
+}
+
+input,
+textarea {
+  outline: none;
+  background: transparent;
+  border: none;
+  caret-color: transparent;
+}
+
+@keyframes blink {
+
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0;
+  }
+}
+
+@keyframes scanline {
+  0% {
+    transform: translateY(-100%);
+  }
+
+  100% {
+    transform: translateY(100vh);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(6px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes glitch {
+
+  0%,
+  100% {
+    transform: translate(0);
+  }
+
+  20% {
+    transform: translate(-2px, 1px);
+  }
+
+  40% {
+    transform: translate(2px, -1px);
+  }
+
+  60% {
+    transform: translate(-1px, 2px);
+  }
+
+  80% {
+    transform: translate(1px, -2px);
+  }
+}
+
+.animate-blink {
+  animation: blink 1s step-end infinite;
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.3s ease-in;
+}
+
+.animate-slideIn {
+  animation: slideIn 0.2s ease-out;
+}
+
+.animate-glitch {
+  animation: glitch 0.3s steps(1) infinite;
+}
+
+.ascii-art {
+  line-height: 1.2;
+  letter-spacing: 0.04em;
+}
