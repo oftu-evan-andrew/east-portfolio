@@ -1,8 +1,21 @@
 @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&display=swap');
 
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+
+@theme {
+  --font-mono: 'JetBrains Mono', 'Fira Code', Consolas, monospace;
+  --color-terminal-bg: #0c0c0c;
+  --color-terminal-surface: #141414;
+  --color-terminal-border: #1e1e1e;
+  --color-terminal-green: #00ff41;
+  --color-terminal-amber: #ffb800;
+  --color-terminal-red: #ff3333;
+  --color-terminal-blue: #4fc3f7;
+  --color-terminal-white: #f5f5f5;
+  --color-terminal-text: #c8c8c8;
+  --color-terminal-muted: #8a8a8a;
+  --color-terminal-comment: #5a5a5a;
+}
 
 :root {
   color-scheme: dark;
