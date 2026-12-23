@@ -1,16 +1,143 @@
 <!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8" />
-  <link rel="icon" type="image/png" href="/east.png" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>east</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evan Andrew Tilaon, web and mobile developer</title>
+  <meta name="description" content="Computer Science student in Quezon City who builds web and mobile apps. Looking for a paid software development internship.">
+  <meta property="og:title" content="Evan Andrew Tilaon, web and mobile developer">
+  <meta property="og:description" content="Computer Science student in Quezon City who builds web and mobile apps. Looking for a paid software development internship.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://eastworks.vercel.app/img/share.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="/east.png">
+  <link rel="preload" href="/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/motion.js"></script>
 </head>
-
 <body>
-  <div id="root"></div>
-  <script type="module" src="/src/main.tsx"></script>
-</body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap top">
+    <a class="name" href="/">Evan Andrew Tilaon</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="/#projects">Projects</a></li>
+        <li><a href="/#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
+  <main id="main">
+    <section class="wrap intro">
+      <div class="words">
+      <h1>Hi, I’m Evan.<br>I build web and mobile apps.</h1>
+      <p>I’m a Computer Science student in Quezon City looking for a paid software development internship. I can start right away, remote or on-site.</p>
+      <div class="actions">
+        <a class="button" href="/Evan-Tilaon-Resume.pdf">View my resume</a>
+        <a class="button plain" href="mailto:evanandrewserrano.tilaon@gmail.com">Email me</a>
+        </div>
+      </div>
+      <ul class="shelf" aria-label="My projects">
+        <li><a class="tile binderly" href="#binderly"><img src="/img/mascot-happy.svg" alt="Binderly" width="388" height="236"></a></li>
+        <li><a class="tile barbershop" href="#barbershop" aria-label="Barbershop system"><span class="pole" data-play><span></span></span></a></li>
+        <li><a class="tile gulaman" href="#gulaman"><img src="/img/gulaman-phone.webp" alt="Gulaman Express" width="390" height="780"></a></li>
+      </ul>
+    </section>
+
+    <div id="projects">
+      <section id="binderly" class="project binderly">
+        <div class="wrap">
+          <div>
+            <h2>Binderly</h2>
+            <p class="what">A study planner for students that works without internet.</p>
+            <p class="role">Students keep their courses, tasks and class schedules in one app, and can publish a portfolio of their work. I was the developer in a school team of three.</p>
+            <a class="more" href="/binderly/">How we made Binderly</a>
+          </div>
+          <div class="faces">
+          <svg class="watching hops" data-play role="img" aria-label="Binderly’s mascot, a yellow binder clip with big eyes" viewBox="-4 -4 388 236" width="388" height="236">
+            <defs><linearGradient id="body" x1="0" y1="0" x2="0" y2="228" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FED474"/><stop offset="0.36" stop-color="#FFCE65"/><stop offset="0.66" stop-color="#FEBF3E"/><stop offset="1" stop-color="#FFB017"/></linearGradient></defs>
+            <path d="M196.7 0C155 0 121.7 23 121.7 52V79H60C26.9 79 0 106.8 0 141V166C0 200.2 26.9 228 60 228H320C353.1 228 380 200.2 380 166V141C380 106.8 353.1 79 320 79H271.7V52C271.7 23 238.4 0 196.7 0Z" fill="url(#body)"/>
+            <circle cx="196.7" cy="43" r="18" fill="#FFFFFF"/>
+            <ellipse cx="115.6" cy="147.2" rx="30.6" ry="19.0" fill="#ED6F25"/>
+            <ellipse cx="261.8" cy="147.2" rx="31.1" ry="19.0" fill="#ED6F25"/>
+            <g class="eye"><circle cx="164.7" cy="119.3" r="32.2" fill="#FFFFFF"/><circle class="pupil" cx="164.1" cy="108.2" r="17.9" fill="#000000"/></g>
+            <g class="eye"><circle cx="229.1" cy="109.2" r="32.2" fill="#FFFFFF"/><circle class="pupil" cx="229.6" cy="96.6" r="17.9" fill="#000000"/></g>
+          </svg>
+          <img class="hops" src="/img/mascot-shy.svg" alt="The mascot looking shy" width="388" height="236">
+          <img class="hops" src="/img/mascot-excited.svg" alt="The mascot looking excited" width="388" height="236">
+          </div>
+        </div>
+      </section>
+
+      <section id="barbershop" class="project barbershop">
+        <div class="wrap">
+          <div>
+            <h2>Barbershop system</h2>
+            <p class="what">One web app for a barbershop’s clients, barbers and owner.</p>
+            <p class="role">It handles daily services, payments and reports across several branches. I’m the main developer of the web app, which is a team project.</p>
+            <a class="more" href="/barbershop/">How the barbershop system works</a>
+          </div>
+          <div class="shop">
+          <span class="pole" data-play aria-hidden="true"><span></span></span>
+          <ul class="people">
+            <li><h3>Clients</h3><p>Follow their visits and collect loyalty points.</p></li>
+            <li><h3>Barbers</h3><p>Record services and payments from their phones.</p></li>
+            <li><h3>The owner</h3><p>Sees sales, sets opening hours and checks the cash.</p></li>
+          </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="gulaman" class="project gulaman">
+        <div class="wrap">
+          <div>
+            <h2>Gulaman Express</h2>
+            <p class="what">Order booking for a small business.</p>
+            <p class="role">Staff put each order on a calendar and follow it until it’s delivered. I designed and built it on my own.</p>
+            <a class="more" href="/gulaman/">How I made Gulaman Express</a>
+          </div>
+          <div class="showcase">
+            <div class="screens" data-play>
+              <img class="wide" src="/img/gulaman-calendar.webp" alt="Gulaman Express calendar with two orders on January 8" width="1280" height="869">
+              <img class="phone" src="/img/gulaman-phone.webp" alt="The same calendar on a phone" width="390" height="780">
+            </div>
+            <div class="order" hidden>
+              <p><strong>Ben Santos</strong><br>3 × Gulaman</p>
+              <p class="status" data-step="0" aria-live="polite">Pending</p>
+              <button type="button">Mark as confirmed</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section id="about" class="wrap about">
+      <div>
+        <h2>About me</h2>
+        <p>I study Computer Science at the Asian Institute of Computer Studies and expect to graduate in 2027. An internship is part of my degree.</p>
+        <p>I like building things people can use: a planner for students, a booking calendar for a small business, a daily tool for a barbershop.</p>
+      </div>
+      <div>
+        <h2>What I work with</h2>
+        <dl>
+          <dt>Languages</dt><dd>TypeScript, JavaScript, Python, SQL, HTML, CSS</dd>
+          <dt>Building apps</dt><dd>React, React Native, Next.js, Flask, Tailwind CSS</dd>
+          <dt>Data and tools</dt><dd>PostgreSQL, SQLite, Supabase, Git, Docker, Vercel, Cloudflare</dd>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="wrap contact">
+    <h2>Get in touch</h2>
+    <p>I’m looking for a paid software development internship, and I can start right away.</p>
+    <p><a class="mail" href="mailto:evanandrewserrano.tilaon@gmail.com">evanandrewserrano.tilaon<wbr>@gmail.com</a></p>
+    <ul>
+      <li><a href="/Evan-Tilaon-Resume.pdf">Resume (PDF)</a></li>
+      <li><a href="https://www.linkedin.com/in/evan-andrew-tilaon-697465384">LinkedIn</a></li>
+      <li><a href="https://github.com/oftu-evan-andrew">GitHub</a></li>
+    </ul>
+  </footer>
+</body>
 </html>

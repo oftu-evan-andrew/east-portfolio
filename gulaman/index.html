@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gulaman Express, order booking by Evan Tilaon</title>
+  <meta name="description" content="An order booking web app for a small business, designed and built by Evan Tilaon.">
+  <meta property="og:title" content="Gulaman Express, order booking by Evan Tilaon">
+  <meta property="og:description" content="An order booking web app for a small business, designed and built by Evan Tilaon.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://eastworks.vercel.app/img/share.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="/east.png">
+  <link rel="preload" href="/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap top">
+    <a class="name" href="/">Evan Andrew Tilaon</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="/#projects">Projects</a></li>
+        <li><a href="/#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="gulaman">
+      <div class="wrap cover">
+        <h1>Gulaman Express</h1>
+        <p>Order booking for a small business. Staff put each order on a calendar and follow it until it’s delivered.</p>
+      </div>
+    </div>
+    <div class="wrap story">
+      <figure>
+        <img src="/img/gulaman-calendar.webp" alt="Calendar for January 2027. January 8 is selected and lists two orders, one confirmed and one pending" width="1280" height="869">
+        <figcaption>The calendar shows how many orders are due each day. Names and orders are made up.</figcaption>
+      </figure>
+      <section>
+        <h2>What it does</h2>
+        <ul>
+          <li>Books orders with the customer, products, delivery date and payment.</li>
+          <li>Moves each order from pending to confirmed to delivered.</li>
+          <li>Gives admins full control, while viewers can only follow orders and update their status.</li>
+          <li>Shows sales by day and by month, and keeps a record of every change.</li>
+        </ul>
+      </section>
+      <section>
+        <h2>My part</h2>
+        <p>I made this on my own, from the first screen to putting it online.</p>
+      </section>
+      <section>
+        <h2>The interesting problem: double orders</h2>
+        <p>On a slow connection, tapping Save twice created the same order twice. Now each new order form carries a one-time code. If the same code arrives again, the app knows it already has that order and doesn’t save another.</p>
+      </section>
+      <figure>
+        <img src="/img/gulaman-sales.webp" alt="Sales page with totals for January and a bar chart of daily sales" width="1280" height="946" loading="lazy">
+        <figcaption>The sales page, with made-up numbers.</figcaption>
+      </figure>
+      <section>
+        <h2>Built with</h2>
+        <p>Python and Flask, with a PostgreSQL database, hosted on Vercel.</p>
+      </section>
+      <a class="next" href="/binderly/">Next project: Binderly</a>
+    </div>
+  </main>
+
+  <footer id="contact" class="wrap contact">
+    <h2>Get in touch</h2>
+    <p>I’m looking for a paid software development internship, and I can start right away.</p>
+    <p><a class="mail" href="mailto:evanandrewserrano.tilaon@gmail.com">evanandrewserrano.tilaon<wbr>@gmail.com</a></p>
+    <ul>
+      <li><a href="/Evan-Tilaon-Resume.pdf">Resume (PDF)</a></li>
+      <li><a href="https://www.linkedin.com/in/evan-andrew-tilaon-697465384">LinkedIn</a></li>
+      <li><a href="https://github.com/oftu-evan-andrew">GitHub</a></li>
+    </ul>
+  </footer>
+</body>
+</html>

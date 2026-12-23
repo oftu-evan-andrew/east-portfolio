@@ -1,0 +1,184 @@
+@font-face { font-family: Bricolage; src: url(/fonts/bricolage.woff2) format('woff2'); font-weight: 200 800; font-display: swap; }
+@font-face { font-family: Atkinson; src: url(/fonts/atkinson-400.woff2) format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: Atkinson; src: url(/fonts/atkinson-700.woff2) format('woff2'); font-weight: 700; font-display: swap; }
+
+:root {
+  color-scheme: light dark;
+  --page: #ffffff; --ink: #1b2a4a; --soft: #4d5b75; --line: #d5dce7; --link: #1d4fc4;
+  --button: #1b2a4a; --on-button: #ffffff;
+  --binderly: #ffe39a; --on-binderly: #33260a;
+  --gulaman: #bd0c0c; --on-gulaman: #ffffff;
+  --barber: #1b2a4a; --on-barber: #ffffff;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #141b2b; --ink: #eef2f9; --soft: #b3bfd3; --line: #33405a; --link: #9dbcff;
+    --button: #eef2f9; --on-button: #141b2b; --barber: #2a3c63;
+  }
+}
+
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { background: var(--page); color: var(--ink); font: 1.125rem/1.6 Atkinson, system-ui, sans-serif; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: var(--link); text-underline-offset: 0.18em; }
+:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; border-radius: 4px; }
+h1, h2, h3 { font-family: Bricolage, system-ui, sans-serif; line-height: 1.1; text-wrap: balance; }
+h1 { font-size: clamp(2.5rem, 1.6rem + 4vw, 4.25rem); font-weight: 750; letter-spacing: -0.02em; }
+h2 { font-size: clamp(1.75rem, 1.4rem + 1.6vw, 2.5rem); font-weight: 700; letter-spacing: -0.01em; }
+h3 { font-size: 1.375rem; font-weight: 700; line-height: 1.25; }
+
+.wrap { width: min(70rem, 100% - 2.5rem); margin-inline: auto; }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 1rem; top: 1rem; background: var(--page); padding: 0.75rem 1rem; z-index: 2; }
+
+.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 2rem; padding-block: 1rem; }
+.top a { color: var(--ink); text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; }
+.top a:hover { text-decoration: underline; }
+.top .name { font: 700 1.25rem Bricolage, system-ui, sans-serif; }
+.top ul { display: flex; gap: 1.5rem; padding: 0; list-style: none; }
+
+.intro { display: grid; gap: 2.5rem; padding-top: clamp(2rem, 6vw, 5rem); }
+.words { padding-bottom: 1rem; }
+.intro h1 { max-width: 14ch; }
+.intro p { max-width: 38rem; margin-top: 1.5rem; font-size: 1.25rem; }
+.actions { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 2rem; }
+.button { display: inline-flex; align-items: center; min-height: 52px; padding: 0.5rem 1.5rem; border: 2px solid var(--button); border-radius: 8px; background: var(--button); color: var(--on-button); font-weight: 700; text-decoration: none; }
+.button.plain { background: transparent; color: var(--ink); }
+.button:hover { text-decoration: underline; }
+
+.project { padding-block: clamp(3rem, 6vw, 5.5rem); overflow: hidden; }
+.project .wrap { display: grid; gap: 2.5rem; align-items: center; }
+.project h2 { font-size: clamp(2.25rem, 1.6rem + 3vw, 3.5rem); }
+.project .what { font-size: 1.375rem; line-height: 1.4; margin-top: 0.75rem; max-width: 28ch; }
+.project .role { margin-top: 1.25rem; max-width: 32rem; }
+.project .more { display: inline-flex; align-items: center; min-height: 44px; margin-top: 1rem; font-weight: 700; }
+.project a { color: inherit; }
+.project :focus-visible { outline-color: currentColor; }
+.binderly { background: var(--binderly); color: var(--on-binderly); }
+.gulaman { background: var(--gulaman); color: var(--on-gulaman); }
+.barbershop { background: var(--barber); color: var(--on-barber); }
+@media (min-width: 56rem) {
+  .project .wrap { grid-template-columns: 5fr 6fr; gap: 4rem; }
+}
+
+.faces { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem 1.5rem; width: 100%; max-width: 24rem; justify-self: center; }
+.faces > * { width: 100%; height: auto; }
+.faces > :first-child { grid-column: 1 / -1; }
+.screens { position: relative; padding: 0 12% 4% 0; }
+.screens .wide { border-radius: 10px; }
+.screens .phone { position: absolute; right: 0; bottom: 0; width: 25%; border-radius: 10px; border: 4px solid #111; }
+.people { display: grid; gap: 1.75rem; padding: 0; list-style: none; }
+.people h3 { font-size: 1.625rem; }
+.people li + li { border-top: 1px solid rgb(255 255 255 / 0.35); padding-top: 1.75rem; }
+
+.about { display: grid; gap: 3rem; padding-block: clamp(3.5rem, 7vw, 6rem); }
+.about p { max-width: 38rem; margin-top: 1rem; }
+.about dl { margin-top: 1rem; }
+.about dt { font-weight: 700; }
+.about dd { margin: 0 0 1rem; color: var(--soft); }
+@media (min-width: 56rem) { .about { grid-template-columns: 5fr 6fr; gap: 4rem; } }
+
+.contact { border-top: 1px solid var(--line); padding-block: clamp(3rem, 6vw, 5rem); }
+.contact p { margin-top: 1rem; }
+.contact .mail { font: 700 clamp(1rem, 0.5rem + 2vw, 1.75rem) Bricolage, system-ui, sans-serif; overflow-wrap: anywhere; }
+.contact ul { display: flex; flex-wrap: wrap; gap: 0 2rem; margin-top: 1rem; padding: 0; list-style: none; }
+.contact li a { display: inline-flex; align-items: center; min-height: 44px; }
+.contact .mail { display: inline-block; padding-block: 0.875rem; }
+
+.cover { padding-block: clamp(2.5rem, 6vw, 5rem); }
+.cover p { font-size: 1.375rem; line-height: 1.45; margin-top: 1rem; max-width: 34rem; }
+.cover .faces { max-width: 20rem; margin-top: 2.5rem; justify-self: start; }
+.story { padding-block: clamp(2.5rem, 5vw, 4rem); }
+.story section { max-width: 42rem; }
+.story section + section, .story figure + section, .story section + figure { margin-top: 3rem; }
+.story p, .story ul, .story ol { margin-top: 1rem; }
+.story li + li { margin-top: 0.5rem; }
+.story figure img { border: 1px solid var(--line); border-radius: 10px; }
+.story figcaption { color: var(--soft); font-size: 1rem; margin-top: 0.75rem; }
+.next { display: inline-flex; align-items: center; min-height: 44px; margin-top: 3rem; font-weight: 700; }
+
+/* The three project blocks on the first screen. They stand on the Binderly section below. */
+.shelf { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; align-items: end; height: 13rem; padding: 0; list-style: none; overflow: hidden; }
+.shelf li { display: flex; align-items: end; height: 100%; }
+.tile { position: relative; display: flex; justify-content: center; width: 100%; border-radius: 14px 14px 0 0; }
+.tile:focus-visible { outline-offset: -5px; outline-color: currentColor; }
+.tile.binderly { height: 48%; }
+.tile.binderly img { position: absolute; bottom: calc(100% - 0.25rem); width: 84%; }
+.tile.barbershop { height: 92%; padding-top: 1.25rem; }
+.tile.gulaman { height: 74%; padding-top: 1rem; overflow: hidden; }
+.tile.gulaman img { width: 72%; height: auto; align-self: start; border: 3px solid #111; border-radius: 10px; }
+@media (min-width: 56rem) {
+  .intro { grid-template-columns: 6fr 5fr; gap: 3rem; }
+  .words { padding-bottom: clamp(3rem, 6vw, 5rem); }
+  .shelf { height: auto; min-height: 24rem; gap: 1rem; }
+}
+
+.pole { display: block; flex: none; width: 2.75rem; border: solid #dfe5ef; border-width: 10px 3px; border-radius: 10px; overflow: hidden; background: #fff; }
+.pole span { display: block; height: calc(100% + 340px); background: repeating-linear-gradient(-45deg, #fff 0 12px, #c8102e 12px 24px, #fff 24px 36px, #2a56b0 36px 48px); }
+.tile .pole { height: calc(100% - 1.25rem); }
+.shop { display: flex; gap: 2rem; }
+.shop .people { flex: 1; }
+
+.order { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1rem; margin-top: 1.25rem; padding: 1rem 1.25rem; border-radius: 10px; background: #fff; color: #1b1b1b; line-height: 1.4; }
+.order[hidden] { display: none; }
+.order > :first-child { flex: 1 1 8rem; }
+.status { padding: 0.25rem 0.875rem; border-radius: 99px; font-weight: 700; font-size: 1rem; background: #fff3b8; color: #6b4a00; }
+.status[data-step="1"] { background: #dbe7ff; color: #1c3f94; }
+.status[data-step="2"] { background: #d6f5df; color: #14592b; }
+.order button { min-height: 44px; min-width: 11rem; padding: 0.5rem 1rem; border: 0; border-radius: 8px; background: var(--gulaman); color: var(--on-gulaman); font: 700 1rem Atkinson, system-ui, sans-serif; cursor: pointer; }
+.order :focus-visible { outline-color: #1b1b1b; }
+
+.eye { transform-box: fill-box; transform-origin: center; }
+
+@media (prefers-reduced-motion: no-preference) {
+  :root { --out: cubic-bezier(0.22, 1, 0.36, 1); }
+  @view-transition { navigation: auto; }
+  :is(.project h2, .cover h1) { width: fit-content; }
+  .binderly :is(h1, h2) { view-transition-name: binderly; }
+  .barbershop :is(h1, h2) { view-transition-name: barbershop; }
+  .gulaman :is(h1, h2) { view-transition-name: gulaman; }
+
+  .tile { animation: rise 0.8s var(--out) backwards; }
+  li:nth-child(2) .tile { animation-delay: 0.12s; }
+  li:nth-child(3) .tile { animation-delay: 0.24s; }
+  .tile.binderly img { animation: hop 0.6s 0.95s; }
+  .tile.gulaman img { transition: transform 0.3s var(--out); }
+
+  .button, .order button { transition: transform 0.15s var(--out); }
+  :is(.button, .order button):active { transform: scale(0.97); }
+  .status.changed { animation: pop 0.3s var(--out); }
+
+  .playing .eye, .playing.watching .eye { animation: blink 0.22s 0.7s 2; }
+  .pupil { transition: transform 0.12s ease-out; }
+  .hopping { animation: hop 0.6s; }
+  .pole.playing span { animation: turn 4.5s cubic-bezier(0.2, 0.6, 0.3, 1); }
+  .screens.playing .phone { animation: arrive 0.7s var(--out); }
+
+  @media (hover: hover) {
+    .tile.gulaman:hover img { transform: translateY(-0.5rem); }
+    .tile.binderly:hover img { animation: hop-again 0.6s; }
+    .tile.barbershop:hover .pole span { animation: turn-again 4.5s cubic-bezier(0.2, 0.6, 0.3, 1); }
+  }
+}
+
+@keyframes rise { from { transform: translateY(110%); } }
+@keyframes blink { 50% { transform: scaleY(0.08); } }
+@keyframes pop { from { transform: scale(0.85); } }
+@keyframes arrive { from { transform: translateX(45%); opacity: 0; } }
+/* 67.88px is the height of one full set of stripes, so the pole ends where it began. */
+@keyframes turn { from { transform: translateY(0); } to { transform: translateY(-271.53px); } }
+@keyframes turn-again { from { transform: translateY(0); } to { transform: translateY(-271.53px); } }
+@keyframes hop {
+  0%, 100% { transform: none; }
+  15% { transform: scale(1.05, 0.92); }
+  45% { transform: translateY(-14%) scale(0.97, 1.04); }
+  75% { transform: scale(1.03, 0.96); }
+}
+@keyframes hop-again {
+  0%, 100% { transform: none; }
+  15% { transform: scale(1.05, 0.92); }
+  45% { transform: translateY(-14%) scale(0.97, 1.04); }
+  75% { transform: scale(1.03, 0.96); }
+}

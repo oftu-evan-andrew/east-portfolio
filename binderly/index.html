@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Binderly, a study planner by Evan Tilaon</title>
+  <meta name="description" content="A study planner for students that works without internet, built by a school team of three.">
+  <meta property="og:title" content="Binderly, a study planner by Evan Tilaon">
+  <meta property="og:description" content="A study planner for students that works without internet, built by a school team of three.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://eastworks.vercel.app/img/share.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="/east.png">
+  <link rel="preload" href="/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/motion.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap top">
+    <a class="name" href="/">Evan Andrew Tilaon</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="/#projects">Projects</a></li>
+        <li><a href="/#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="binderly">
+      <div class="wrap cover">
+        <h1>Binderly</h1>
+        <p>A study planner for students that works without internet. Each course is a binder that holds its tasks and schedule.</p>
+        <div class="faces">
+          <img class="hops" src="/img/mascot-happy.svg" alt="Binderly’s mascot, a yellow binder clip, smiling" width="388" height="236">
+          <img class="hops" src="/img/mascot-shy.svg" alt="The mascot looking shy" width="388" height="236">
+          <img class="hops" src="/img/mascot-surprised.svg" alt="The mascot looking surprised" width="388" height="236">
+        </div>
+      </div>
+    </div>
+    <div class="wrap story">
+      <section>
+        <h2>What it does</h2>
+        <ul>
+          <li>Keeps courses, tasks and class schedules in one place.</li>
+          <li>Shows classes and deadlines on a calendar.</li>
+          <li>Lets students build and publish a portfolio of their work.</li>
+        </ul>
+      </section>
+      <section>
+        <h2>My part</h2>
+        <p>Binderly was a school project by three classmates. One designed the interface, the app icon and the mascots. One tested the app and reported bugs. I wrote the code, turning the designs into working screens and fixing what our tester found.</p>
+      </section>
+      <section>
+        <h2>The interesting problem: no internet</h2>
+        <p>Students don’t always have a connection, so the app can’t depend on one.</p>
+        <ol>
+          <li>Every change is saved on the phone first, so the app keeps working offline.</li>
+          <li>The change also joins a waiting list of things to send.</li>
+          <li>When the internet is back, the list is sent to our online database, oldest first. An item leaves the list only after it has been sent.</li>
+        </ol>
+        <p>If the same task was changed on two devices, the latest edit is kept. That is simple and suits a personal planner, but it does rely on each device’s clock being right.</p>
+      </section>
+      <section>
+        <h2>Built with</h2>
+        <p>React Native (Expo) and TypeScript, with SQLite on the phone and Cloudflare Workers and D1 online.</p>
+      </section>
+      <a class="next" href="/barbershop/">Next project: Barbershop system</a>
+    </div>
+  </main>
+
+  <footer id="contact" class="wrap contact">
+    <h2>Get in touch</h2>
+    <p>I’m looking for a paid software development internship, and I can start right away.</p>
+    <p><a class="mail" href="mailto:evanandrewserrano.tilaon@gmail.com">evanandrewserrano.tilaon<wbr>@gmail.com</a></p>
+    <ul>
+      <li><a href="/Evan-Tilaon-Resume.pdf">Resume (PDF)</a></li>
+      <li><a href="https://www.linkedin.com/in/evan-andrew-tilaon-697465384">LinkedIn</a></li>
+      <li><a href="https://github.com/oftu-evan-andrew">GitHub</a></li>
+    </ul>
+  </footer>
+</body>
+</html>

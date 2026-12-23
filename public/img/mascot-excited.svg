@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 388 236" width="388" height="236">
+  <title>Binderly mascot: excited</title>
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="228" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FED474"/>
+      <stop offset="0.36" stop-color="#FFCE65"/>
+      <stop offset="0.66" stop-color="#FEBF3E"/>
+      <stop offset="1" stop-color="#FFB017"/>
+    </linearGradient>
+    <linearGradient id="lid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FCB421"/>
+      <stop offset="1" stop-color="#FDCA5E"/>
+    </linearGradient>
+    <linearGradient id="question" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FEB727"/>
+      <stop offset="1" stop-color="#FFC853"/>
+    </linearGradient>
+  </defs>
+  <path d="M196.7 0C155 0 121.7 23 121.7 52V79H60C26.9 79 0 106.8 0 141V166C0 200.2 26.9 228 60 228H320C353.1 228 380 200.2 380 166V141C380 106.8 353.1 79 320 79H271.7V52C271.7 23 238.4 0 196.7 0Z" fill="url(#body)"/>
+  <circle cx="196.7" cy="43" r="18" fill="#FFFFFF"/>
+  <ellipse cx="115.1" cy="147.7" rx="30.9" ry="19.0" fill="#ED6F25"/>
+  <ellipse cx="273.1" cy="147.7" rx="31.5" ry="19.0" fill="#ED6F25"/>
+  <polygon points="132,92 188.8,112.6 188.8,130.7 132,151.3 132,134.4 169.2,121.6 132,108.9" fill="#000000"/>
+  <polygon points="264.9,92 208.9,112.6 208.9,130.7 264.9,151.3 264.9,134.4 229,121.6 264.9,108.9" fill="#000000"/>
+</svg>
